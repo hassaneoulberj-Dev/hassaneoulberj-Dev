@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:7C3AED,100:111827&height=180&section=header&text=Hassane%20Oulberj&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
+  <img width="100%" alt="Hassane Oulberj" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:7C3AED,100:111827&height=180&section=header&text=Hassane%20Oulberj&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
 </div>
 
 <div align="center">
@@ -31,16 +31,20 @@ I'm passionate about **Data Science, Machine Learning and Artificial Intelligenc
 <div align="center">
 
 ### 💻 Programming Languages
-<img src="https://skillicons.dev/icons?i=python,java,mysql" />
+<img src="https://skillicons.dev/icons?i=python,java,mysql" alt="Python, Java, MySQL" />
 
 ### 🤖 AI, ML & Data Science
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="TensorFlow, scikit-learn, OpenCV" />
 <br>
-<img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-0F766E?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Streamlit-0F766E?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 
-### 📊 Databases & Tools
-<img src="https://skillicons.dev/icons?i=git,github,mysql" />
+### 📊 Databases, BI & Tools
+<img src="https://skillicons.dev/icons?i=git,github,mysql" alt="Git, GitHub, MySQL" />
+<br>
+<img src="https://img.shields.io/badge/Power_BI-7C3AED?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
+&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/ArcGIS-0F766E?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS" />
 <br>
 <img src="https://img.shields.io/badge/NumPy-0F766E?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 &nbsp;&nbsp;
@@ -51,9 +55,9 @@ I'm passionate about **Data Science, Machine Learning and Artificial Intelligenc
 
 <div align="center">
 
-### 🛡️ Hybrid Intrusion Detection Models
+### 🛡️ [Hybrid Intrusion Detection Models](https://github.com/hassaneoulberj-Dev/unsw-nb15-hybrid-detection)
 **Tech Stack:** `Python` `LSTM` `XGBoost` `Random Forest` `scikit-learn`  
-**Key Features:** Academic experiments on UNSW-NB15 combining feature extraction and classification, with exported metrics and comparison plots.
+**Key Features:** Five hybrid models on UNSW-NB15 (LSTM, MLP or PCA feature extraction + tree-based classifiers), with leakage-safe preprocessing, exported metrics and comparison plots.
 
 ---
 
@@ -69,7 +73,7 @@ I'm passionate about **Data Science, Machine Learning and Artificial Intelligenc
 
 ---
 
-### 🔬 Image Contrast Lab
+### 🔬 [Image Contrast Lab](https://github.com/hassaneoulberj-Dev/image-contrast-lab)
 **Tech Stack:** `Python` `Streamlit` `OpenCV` `scikit-image`  
 **Key Features:** HE, CLAHE, gamma correction and contrast stretching, with histogram comparisons and downloadable results.
 
@@ -78,6 +82,18 @@ I'm passionate about **Data Science, Machine Learning and Artificial Intelligenc
 ### 🎓 [PFE — Evaluation Grid](https://github.com/hassaneoulberj-Dev/pfe-grille-evaluation)
 **Tech Stack:** `Python` `MySQL`  
 **Key Features:** A desktop application supporting an academic evaluation workflow with database integration.
+
+---
+
+### 🏆 [AFCON 2025 — Business Intelligence](https://github.com/hassaneoulberj-Dev/afcon-2025-business-intelligence)
+**Tech Stack:** `MySQL` `Talend` `Power BI` `Data Warehouse`  
+**Key Features:** Star-schema data warehouse (4 dimensions, 3 fact tables) and a seven-page Power BI dashboard covering 52 matches, 24 teams and 555 players.
+
+---
+
+### 🗺️ [GIS — Errachidia Agricultural Mapping](https://github.com/hassaneoulberj-Dev/sig-errachidia)
+**Tech Stack:** `ArcGIS` `AHP` `MEDALUS` `Remote Sensing`  
+**Key Features:** Multi-criteria mapping of land suitable for agriculture and environmental sensitivity to desertification (ESAI) in the Errachidia province.
 
 </div>
 
@@ -123,5 +139,5 @@ I'm passionate about **Data Science, Machine Learning and Artificial Intelligenc
 </div>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:7C3AED,100:111827&height=120&section=footer"/>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:7C3AED,100:111827&height=120&section=footer"/>
 </div>
