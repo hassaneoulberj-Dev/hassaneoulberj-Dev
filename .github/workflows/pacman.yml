@@ -23,7 +23,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Generate Pac-Man SVG animations
-        uses: abozanona/pacman-contribution-graph@main
+        # Version figée par SHA (v5.3.2) : @main exécuterait tout nouveau code
+        # de l'action avec un jeton autorisé à écrire dans le dépôt.
+        uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa # v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -35,7 +37,7 @@ jobs:
           test -s dist/pacman-contribution-graph-dark.svg
 
       - name: Publish animations
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd # v3.1.0
         with:
           target_branch: output
           build_dir: dist
